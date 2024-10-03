@@ -1,3 +1,4 @@
+import utils.session
 number1 = float(input('Type the first number: '))
 number2 = float(input('Type the second number: '))
 Sign = input('Sign: ')
